@@ -1,0 +1,22 @@
+{
+  "registry": {
+    "crv": "Ed25519",
+    "x": "QB1J3nKhb6EHPlLv7JPP1tMK35xSgrywfwQPvrizhBA",
+    "kty": "OKP"
+  },
+  "issuer": {
+    "crv": "Ed25519",
+    "x": "Bu4J17SlPRTLjYAFVPN1E_hoMtJaNZq8jnnmYRFaMgI",
+    "kty": "OKP"
+  },
+  "desk": {
+    "crv": "Ed25519",
+    "x": "kNe8GpaWJ6ViimqNvEgzm5GvfjqDGPNYE_dBN2bgtMk",
+    "kty": "OKP"
+  },
+  "team-a": {
+    "crv": "Ed25519",
+    "x": "4tpllU0gN1kghsZPyNFwXFe_QCXmNtEyOBaRJIMUsng",
+    "kty": "OKP"
+  }
+}

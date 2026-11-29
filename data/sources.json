@@ -1,0 +1,155 @@
+{
+  "facts": {
+    "identities": [
+      [
+        "union/s-14",
+        "P-14"
+      ],
+      [
+        "north/t-9",
+        "P-19"
+      ],
+      [
+        "union/s-88",
+        "P-88"
+      ]
+    ],
+    "documents": [
+      [
+        "n-14",
+        "P-14",
+        "队员证"
+      ],
+      [
+        "n-19",
+        "P-19",
+        "运动员证"
+      ],
+      [
+        "n-88",
+        "P-88",
+        "旧队员证"
+      ]
+    ],
+    "memberships": [
+      [
+        "P-14",
+        "team-a",
+        "relay",
+        "driver",
+        0,
+        100
+      ],
+      [
+        "P-19",
+        "team-b",
+        "relay",
+        "alternate",
+        0,
+        100
+      ],
+      [
+        "P-88",
+        "team-a",
+        "relay",
+        "alternate",
+        0,
+        100
+      ]
+    ],
+    "slots": [
+      [
+        "relay",
+        "team-b",
+        "alt-b",
+        50,
+        90
+      ],
+      [
+        "relay",
+        "team-a",
+        "alt-a",
+        50,
+        90
+      ]
+    ]
+  },
+  "observations": [
+    {
+      "arrived_at": 23,
+      "issuer": "registry",
+      "kind": "identity-association",
+      "id": "pair-4",
+      "claims": {
+        "left": "P-14",
+        "right": "P-19",
+        "source": "joint-14"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InJlZ2lzdHJ5In0.eyJpc3MiOiJyZWdpc3RyeSIsInJlZiI6InBhaXItNCIsImtpbmQiOiJpZGVudGl0eS1hc3NvY2lhdGlvbiIsImxlZnQiOiJQLTE0IiwicmlnaHQiOiJQLTE5Iiwic291cmNlIjoiam9pbnQtMTQifQ.xijHeOHkT4JPMou4vJH8KwW8vjahR9L4jncaZMQ1NJmPfDV-xkffKqfoCdJKMJDCTXKe0Cbb9siVQV3jJB9BBw"
+    },
+    {
+      "arrived_at": 48,
+      "issuer": "issuer",
+      "kind": "evidence-disagreement",
+      "id": "id-6",
+      "claims": {
+        "association": "pair-4",
+        "documents": [
+          "n-14",
+          "n-19"
+        ]
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6Imlzc3VlciJ9.eyJpc3MiOiJpc3N1ZXIiLCJyZWYiOiJpZC02Iiwia2luZCI6ImV2aWRlbmNlLWRpc2FncmVlbWVudCIsImFzc29jaWF0aW9uIjoicGFpci00IiwiZG9jdW1lbnRzIjpbIm4tMTQiLCJuLTE5Il19.SuenYPmLWPhY4NSHFJ-0oG9xIpWVs__LbnWKYlUbQTJlF0KkdI-Yw39FGJu8IHMAK1nSuaEiEpDFX4AUBr5uDQ"
+    },
+    {
+      "arrived_at": 50,
+      "issuer": "desk",
+      "kind": "checkin-request",
+      "id": "sub-1",
+      "claims": {
+        "identity": "north/t-9",
+        "slot": "alt-b"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImRlc2sifQ.eyJpc3MiOiJkZXNrIiwicmVmIjoic3ViLTEiLCJraW5kIjoiY2hlY2tpbi1yZXF1ZXN0IiwiaWRlbnRpdHkiOiJub3J0aC90LTkiLCJzbG90IjoiYWx0LWIifQ.NtmQTJQhgwOgSkPsXal8WhCLknK9Y5Abek8XEa7IpBfq5AR1AY-u2ABnpG5YrCSZLZ3ZZfOZpc7x5asjJd4KDg"
+    },
+    {
+      "arrived_at": 60,
+      "issuer": "registry",
+      "kind": "split-authorized",
+      "id": "split-4",
+      "claims": {
+        "association": "pair-4",
+        "from": "joint-14",
+        "people": [
+          "P-14",
+          "P-19"
+        ]
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InJlZ2lzdHJ5In0.eyJpc3MiOiJyZWdpc3RyeSIsInJlZiI6InNwbGl0LTQiLCJraW5kIjoic3BsaXQtYXV0aG9yaXplZCIsImFzc29jaWF0aW9uIjoicGFpci00IiwiZnJvbSI6ImpvaW50LTE0IiwicGVvcGxlIjpbIlAtMTQiLCJQLTE5Il19.spDV5Yls_DAkHt-iRaAup31V8B8hUBJ_HyHsVmOM48-BX93Ht2BuOt-kn0drK0A-26ZDrv9JbaGqSAZoO6FjDg"
+    },
+    {
+      "arrived_at": 63,
+      "issuer": "desk",
+      "kind": "checkin-receipt",
+      "id": "rec-8",
+      "claims": {
+        "request": "sub-1",
+        "slot": "alt-b",
+        "native_evidence": "n-19",
+        "confirmed_at": 53
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6ImRlc2sifQ.eyJpc3MiOiJkZXNrIiwicmVmIjoicmVjLTgiLCJraW5kIjoiY2hlY2tpbi1yZWNlaXB0IiwicmVxdWVzdCI6InN1Yi0xIiwic2xvdCI6ImFsdC1iIiwibmF0aXZlX2V2aWRlbmNlIjoibi0xOSIsImNvbmZpcm1lZF9hdCI6NTN9.vwUvLDxEdoap535fhuipLr32Al3oF9sWmBN3snk9H9w2WtDVN1cODoX7qnGj5_doajDHbs6xI1oONtVhOCTTAg"
+    },
+    {
+      "arrived_at": 66,
+      "issuer": "team-a",
+      "kind": "alternate-list",
+      "id": "slot-v2",
+      "claims": {
+        "slot": "alt-a",
+        "person": "P-88"
+      },
+      "proof": "eyJhbGciOiJFZERTQSIsImtpZCI6InRlYW0tYSJ9.eyJpc3MiOiJ0ZWFtLWEiLCJyZWYiOiJzbG90LXYyIiwia2luZCI6ImFsdGVybmF0ZS1saXN0Iiwic2xvdCI6ImFsdC1hIiwicGVyc29uIjoiUC04OCJ9.m6mT3qn9mA8ykWtVH3q-Si7bH_n5AsrKtgAYDL6Cv-HS94SK6bgb7D7WBKkRyxtelVHxbq1xoKMVypIZUHeOBw"
+    }
+  ]
+}
